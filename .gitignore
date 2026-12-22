@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Password-Vault.pdf
+
+# never commit real vaults or backups
+*.db
+*.db-journal
+vault-backup-*.txt
+demo/
